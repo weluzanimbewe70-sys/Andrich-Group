@@ -1,0 +1,93 @@
+Create a modern, professional, full-stack one-page website for Andrich Group of Companies that can be deployed and made live.
+
+The website must use the Montserrat (Mont) font throughout and have a clean, simple, mobile-friendly, and eye-catching interface suitable for all Zambians.
+
+Frontend Requirements
+
+One-page layout with smooth scrolling
+
+Modern UI with cards, icons, and subtle animations
+
+Use HTML, CSS, JavaScript (or React if preferred)
+
+Import Montserrat (Mont) font from Google Fonts
+
+Responsive design for desktop and mobile
+
+Sections to Include
+
+Hero Section – Andrich Group name, tagline, and call-to-action
+
+About Us – Brief overview of Andrich Group
+
+Our Companies – Cards with short descriptions:
+
+Andrich Coach Services – passenger transportation
+
+Platinum Corporation
+
+Four Brothers Company Limited
+
+Andrich Finance
+
+Andrich Construction – roads, buildings, infrastructure
+
+Royal Orbit Chain of Lodges – hospitality services
+
+Our Services – Simple visual list of services
+
+Why Choose Us – reliability, affordability, professionalism, innovation
+
+Contact Us – Contact form (name, phone number, message)
+
+Footer – Branding and copyright
+
+Backend Requirements
+
+Build a backend using Node.js with Express
+
+Create REST APIs to:
+
+Save contact form submissions
+
+Manage company and service content from admin side
+
+Secure routes with basic authentication for admin access
+
+Database Requirements
+
+Use PostgreSQL or MongoDB
+
+Database tables/collections:
+
+Contact Messages (name, phone, message, date)
+
+Companies (name, description)
+
+Services (title, description)
+
+Ensure clean data validation
+
+Admin Panel
+
+Simple admin dashboard
+
+Ability to:
+
+Add, edit, or delete companies
+
+Add, edit, or delete services
+
+View contact messages
+
+Deployment Requirements
+
+Ready for deployment on Replit
+
+Environment variables for database and secrets
+
+Clean project structure (frontend + backend)
+
+Include README with deployment steps
+
+The final system should be simple, modern, professional, easy to maintain, and suitable for live production use.
